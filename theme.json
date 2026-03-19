@@ -3,6 +3,38 @@
 	"version": 3,
 	"settings": {
 		"appearanceTools": true,
+		"color": {
+			"gradients": [
+				{
+					"color": "#000",
+					"gradient": "linear-gradient(135deg,rgb(14,47,59) 0%,rgba(45,42,99,0.3) 100%)",
+					"name": "gradient1",
+					"slug": "custom-gradient-1"
+				}
+			],
+			"palette": [
+				{
+					"color": "#0e2f3b",
+					"name": "main",
+					"slug": "custom-main"
+				},
+				{
+					"color": "#e6b800e6",
+					"name": "orng",
+					"slug": "custom-orng"
+				},
+				{
+					"color": "#1f637c",
+					"name": "accent1",
+					"slug": "custom-accent-1"
+				},
+				{
+					"color": "#e8e8e8",
+					"name": "bg-color",
+					"slug": "custom-bg-color"
+				}
+			]
+		},
 		"layout": {
 			"contentSize": "620px",
 			"wideSize": "1000px"
@@ -31,12 +63,52 @@
 					"name": "New Font Size 1",
 					"size": "18px",
 					"slug": "custom-1"
+				},
+				{
+					"name": "New Font Size 2",
+					"size": "16px",
+					"slug": "custom-2"
 				}
 			]
 		},
 		"useRootPaddingAwareAlignments": true
 	},
 	"styles": {
+		"blocks": {
+			"core/group": {
+				"border": {
+					"radius": {
+						"bottomLeft": "6px",
+						"bottomRight": "6px",
+						"topLeft": "6px",
+						"topRight": "6px"
+					}
+				},
+				"color": {
+					"text": "var(--wp--preset--color--custom-main)"
+				},
+				"elements": {
+					"heading": {
+						"color": {
+							"text": "var(--wp--preset--color--custom-main)"
+						}
+					},
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--custom-main)"
+						}
+					}
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "var(--wp--preset--spacing--30)",
+						"left": "var(--wp--preset--spacing--50)",
+						"right": "var(--wp--preset--spacing--50)",
+						"top": "var(--wp--preset--spacing--30)"
+					}
+				}
+			}
+		},
 		"color": {
 			"text": "var(--wp--preset--color--black)"
 		},
@@ -47,7 +119,7 @@
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--system-font)",
-					"fontSize": "var(--wp--preset--font-size--medium)",
+					"fontSize": "15px",
 					"textDecoration": "none"
 				}
 			}
